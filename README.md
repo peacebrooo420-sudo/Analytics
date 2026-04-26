@@ -70,5 +70,3 @@ This project focuses on analyzing data to extract meaningful insights, identify 
 - Business insights  
 - Recommendations  
 
-
-git clone https://github.com/your-username/your-repo-name.git
